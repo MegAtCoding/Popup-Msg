@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup Message</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unkempt:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+</head>
+<body>
+
+
+    <div class="container">
+        <div class="msg-notice" id="msgNotice">
+            <p>A Message from Megumi san 💌</p>
+            <button type="button" class="msg-btn" onclick="openPopup()">Click here</button>
+        </div>
+
+
+        <div class="popup" id="popup">
+            <h3>MeowMeow san 🐱</h3>
+            <p>It is so fortunate that I met you in this life💕</p>
+            <button class="close-btn" onclick="closePopup()">❎</button>
+        </div>
+
+
+    </div>
+
+
+<script>
+
+
+let msgNotice = document.getElementById("msgNotice");
+let popup = document.getElementById("popup");
+
+function openPopup(){
+    msgNotice.style.display = "none";
+    popup.classList.add("open-popup");
+}
+
+
+function closePopup(){
+    popup.classList.remove("open-popup");
+}
+
+</script>
+
+
+</body>
+</html>
